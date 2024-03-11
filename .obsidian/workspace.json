@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "d7230e54d7e59a8e",
+        "id": "2c017c348b8b952f",
         "type": "tabs",
         "children": [
           {
-            "id": "8205f3a867487fb4",
+            "id": "659c31512f350cbb",
             "type": "leaf",
             "pinned": true,
             "state": {
@@ -20,21 +20,8 @@
               },
               "pinned": true
             }
-          },
-          {
-            "id": "47607ec225d79693",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "home.md",
-                "mode": "source",
-                "source": true
-              }
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -175,8 +162,9 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "47607ec225d79693",
+  "active": "659c31512f350cbb",
   "lastOpenFiles": [
+    "home.md",
     "scm/ansible.essential.md",
     "os/linux.essential.md",
     "network/tcp ip.essential.md",
@@ -185,7 +173,6 @@
     "container/docker.essential.md",
     "_templates/A. Zhivushko.md",
     "interview.questions.md",
-    "home.md",
     "Welcome.md",
     "uploads/afe011a81379cfac068121d26db1a2c0/view_1_",
     "uploads/afe011a81379cfac068121d26db1a2c0",
