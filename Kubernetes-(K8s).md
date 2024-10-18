@@ -1,15 +1,17 @@
 
-![](https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/Kubernetes-Cheat-Sheet.png)
+[[https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/Kubernetes-Cheat-Sheet.png]]
+
+![](attachments/Kubernetes-Cheat-Sheet.png)
 
 # Kubernetes (K8s) — это программная платформа для автоматического управления контейнеризованными приложениями. K8s предлагает механизмы для развертывания, масштабирования и поддержки контейнеров и микросервисов.
 
-![](https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/k8s.main.png)
+[[https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/k8s.main.png]]
 
 ## Понятия, описывающие архитектуру и функциональность системы Kubernetes:
 
-![](https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/k8s.components.png)
+[[https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/k8s.components.png]]
 
-![k8s cluster](https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/Pasted%20image%2020240327013653.png)
+[[https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/Pasted%20image%2020240327013653.png]]
 
 * **Namespaces** - пространство имен
 
