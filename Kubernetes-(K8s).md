@@ -3,13 +3,13 @@
 
 # Kubernetes (K8s) — это программная платформа для автоматического управления контейнеризованными приложениями. K8s предлагает механизмы для развертывания, масштабирования и поддержки контейнеров и микросервисов.
 
-[[https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/k8s.main.png]]
+![k8s main](https://github.com/ArtZhiv/educational-reflections/blob/main/assets/k8s.main.png)
 
 ## Понятия, описывающие архитектуру и функциональность системы Kubernetes:
 
-[[https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/k8s.components.png]]
+![k8s components](https://github.com/ArtZhiv/educational-reflections/blob/main/assets/k8s.components.png)
 
-[[https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/Pasted%20image%2020240327013653.png]]
+![](https://github.com/ArtZhiv/educational-reflections/blob/main/assets/Pasted%20image%2020240327013653.png)
 
 * **Namespaces** - пространство имен
 
@@ -25,7 +25,7 @@
 
 > Развертывание Kubernetes — это, в первую очередь, поднятие кластера. В кластере обязательно есть хотя бы одна нода. Она состоит из набора машин, которые запускают контейнерные приложения. Обычно на одной ноде кластер не ограничивается, поскольку дополнительные ноды решают проблему отказоустойчивости.
 
-- **Nodes** (узлы / _node.md_) — машины в кластере K8s.
+- **Nodes** (узлы) — машины в кластере K8s.
 
 > Это физические или виртуальные машины, на которых развертываются и запускаются контейнеры с приложениями. Каждый узел содержит сервисы, необходимые для запуска подов.
 >
