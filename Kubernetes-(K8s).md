@@ -1,7 +1,5 @@
 
-[[https://github.com/ArtZhiv/educational-reflections/blob/a60ba4148a20b60f4cd9ad53810a0e9a158c872d/assets/Kubernetes-Cheat-Sheet.png]]
-
-![Kubernetes-Cheat-Sheet](https://github.com/ArtZhiv/educational-reflections/blob/main/assets/Kubernetes-Cheat-Sheet.png)
+![[https://github.com/ArtZhiv/educational-reflections/blob/main/assets/Kubernetes-Cheat-Sheet.png]]
 
 # Kubernetes (K8s) — это программная платформа для автоматического управления контейнеризованными приложениями. K8s предлагает механизмы для развертывания, масштабирования и поддержки контейнеров и микросервисов.
 
