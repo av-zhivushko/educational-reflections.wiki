@@ -1,8 +1,13 @@
+
+![](../assets/Kubernetes-Cheat-Sheet.png)
+
 # Kubernetes (K8s) — это программная платформа для автоматического управления контейнеризованными приложениями. K8s предлагает механизмы для развертывания, масштабирования и поддержки контейнеров и микросервисов.
 
-![The components of a Kubernetes cluster](https://kubernetes.io/images/docs/components-of-kubernetes.svg)
+![](../assets/k8s.main.png)
 
 ## Понятия, описывающие архитектуру и функциональность системы Kubernetes:
+
+![](../assets/k8s.components.png)
 
 ![k8s cluster](Pasted%20image%2020240327013653.png)
 
