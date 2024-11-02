@@ -1,12 +1,12 @@
 # Kubernetes (K8s) — это программная платформа для автоматического управления контейнеризованными приложениями. K8s предлагает механизмы для развертывания, масштабирования и поддержки контейнеров и микросервисов
 
-![kubernetes](https://github.com/ArtZhiv/educational-reflections/blob/main/attachments/k8s.main.png)
+![kubernetes](../blob/main/attachments/k8s.main.png)
 
 ## Понятия, описывающие архитектуру и функциональность системы Kubernetes
 
-![kubernetes components](github.com/ArtZhiv/educational-reflections/blob/main/attachments/k8s.components.png)
+![kubernetes components](../blob/main/attachments/k8s.components.png)
 
-![kubernetes cluster](github.com/ArtZhiv/educational-reflections/blob/main/attachments/Pasted%20image%2020240327013653.png)
+![kubernetes cluster](../blob/main/attachments/Pasted%20image%2020240327013653.png)
 
 * **Namespaces** - пространство имен
 
