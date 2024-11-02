@@ -7,6 +7,7 @@
 ![kubernetes components](https://github.com/ArtZhiv/educational-reflections/blob/main/docs/k8s.components.png)
 
 ![kubernetes cluster](https://github.com/ArtZhiv/educational-reflections/blob/main/docs/Pasted%20image%2020240327013653.png)
+
 :::image type="content" source="github.com/ArtZhiv/educational-reflections/blob/main/docs/Container_Evolution.svg" alt-text="iaas":::
 
 * **Namespaces** - пространство имен
